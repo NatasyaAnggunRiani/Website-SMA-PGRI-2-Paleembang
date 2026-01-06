@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMA PGRI 2 PALEMBANG</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkAoV5X5a5l5/jLkpSxL7sRKqzZo4PM5XgS5kp3s9F5Yd2PzYfP5RL5xg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- AOS Animation Library -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    integrity="sha512-Ho3xZq2E31QkJqga7OqroVvdZrCYJ9VtxxvpG1kKsFcfoTmya4A1NVuMcZV8K4D4ew3Efr2E1VlzLGf+WPG7Iw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Scroll to Top Button -->
+  <button id="scrollToTop" aria-label="Scroll ke atas">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Theme Switch -->
+  <button id="themeToggle" aria-label="Ganti Mode">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <!-- Header & Navigation -->
+  <header class="main-header" data-parallax>
+    <div class="header-glass"></div>
+    <div class="container header-inner">
+      <div class="logo">
+        <!-- Placeholder logo as text, can be replaced with image -->
+        <div class="logo-mark">
+			<img src="logopgri.png" alt="Logo SMA PGRI 2 Palembang">
+		</div>
+        <div class="logo-text">
+          <span class="logo-title">SMA PGRI 2</span>
+          <span class="logo-subtitle">PALEMBANG</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu">
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#fasilitas">Fasilitas</a></li>
+          <li><a href="#jurusan">Program</a></li>
+          <li><a href="#berita">Berita</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#prestasi">Prestasi</a></li>
+          <li><a href="#ekskul">Ekstrakurikuler</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Slider -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-slider">
+      <!-- Slide 1 -->
+      <div class="hero-slide active" style="background-image: url('slide1.jpg');">
+      </div>
+      <!-- Slide 2 -->
+      <div class="hero-slide" style="background-image: url('pgri.2.jpg');">
+      </div>
+      <!-- Slide 3 -->
+      <div class="hero-slide" style="background-image: url('gedungpgri.jpg');">
+      </div>
+    </div>
+
+    <div class="hero-content container" data-aos="fade-up" data-aos-duration="900">
+      <p class="hero-suptitle">Selamat Datang di</p>
+      <h1 class="hero-title">
+        SMA PGRI 2 PALEMBANG
+      </h1>
+      <p class="hero-tagline">
+        <span class="tagline-label">Tagline:</span>
+        <span id="taglineText" class="tagline-animated">
+          Unggul dalam Prestasi, Berkarakter, dan Berwawasan Global
+        </span>
+      </p>
+      <div class="hero-cta">
+        <a href="#profil" class="btn btn-primary">
+          Profil Sekolah
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#kontak" class="btn btn-ghost">
+          PPDB Online
+          <i class="fas fa-file-signature"></i>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <span class="stat-label">Siswa Aktif</span>
+          <span class="stat-number counter" data-target="850">0</span>
+        </div>
+        <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="200">
+          <span class="stat-label">Guru & Staf</span>
+          <span class="stat-number counter" data-target="75">0</span>
+        </div>
+        <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="300">
+          <span class="stat-label">Prestasi</span>
+          <span class="stat-number counter" data-target="120">0</span>
+        </div>
+        <div class="stat-card glass-card" data-aos="fade-up" data-aos-delay="400">
+          <span class="stat-label">Ekstrakurikuler</span>
+          <span class="stat-number counter" data-target="18">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="hero-controls container">
+      <button class="hero-control" id="prevSlide" aria-label="Slide sebelumnya">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="hero-control" id="nextSlide" aria-label="Slide selanjutnya">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+      <div class="hero-dots" id="heroDots"></div>
+    </div>
+  </section>
+
+  <!-- Profil Sekolah -->
+  <section id="profil" class="section section-alt">
+    <div class="container section-inner">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Profil Sekolah</h2>
+        <p class="section-subtitle">
+          Mengenal lebih dekat SMA PGRI 2 PALEMBANG sebagai sekolah unggulan yang siap membentuk generasi berkarakter dan berprestasi.
+        </p>
+      </div>
+
+      <div class="profil-grid">
+        <div class="profil-content" data-aos="fade-right">
+          <div class="glass-card">
+            <h3>Sejarah Singkat</h3>
+            <p>
+              SMA PGRI 2 PALEMBANG merupakan salah satu lembaga pendidikan menengah atas yang
+              berkomitmen untuk mencetak lulusan berkualitas, berakhlak mulia, dan siap
+              berkompetisi di era global. Sejak awal berdiri, sekolah ini terus berkembang
+              melalui peningkatan mutu pembelajaran, sarana prasarana, serta budaya sekolah
+              yang positif.
+            </p>
+          </div>
+
+          <div class="visi-misi">
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="150">
+              <h3><i class="fas fa-eye"></i> Visi</h3>
+              <p>
+                Menjadi sekolah unggul, berprestasi, dan berkarakter berdasarkan IPTEK dan IMTAQ.
+              </p>
+            </div>
+
+            <div class="glass-card" data-aos="fade-up" data-aos-delay="250">
+              <h3><i class="fas fa-bullseye"></i> Misi</h3>
+              <ul class="misi-list">
+                <li>Meningkatkan kualitas pembelajaran.</li>
+                <li>Mengembangkan potensi, bakat, dan minat siswa.</li>
+                <li>Membentuk peserta didik berakhlak mulia dan berdaya saing global.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="profil-visual" data-aos="fade-left">
+          <div class="profil-image-card">
+            <div class="profil-image"
+              style="background-image: url('gedungpgri.jpg');">
+            </div>
+            <div class="profil-overlay-info">
+              <p class="info-label">Lokasi</p>
+              <p class="info-value">JL. JEND. A YANI PALEMBANG, 9/10 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan.</p>
+            </div>
+          </div>
+
+          <div class="kepsek-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="kepsek-avatar"
+              style="background-image: url('kepsek.jpg');">
+            </div>
+            <div class="kepsek-info">
+              <p class="kepsek-label">Kepala Sekolah</p>
+              <h3 class="kepsek-name">Herry, S.pd. M.pd.</h3>
+              <p class="kepsek-role">SMA PGRI 2 PALEMBANG</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Struktur Organisasi (Mini) -->
+      <div class="struktur-org" data-aos="fade-up">
+        <h3 class="struktur-title">Struktur Organisasi Inti</h3>
+        <div class="struktur-grid">
+          <!-- Card 1 -->
+          <div class="struktur-card">
+            <div class="struktur-avatar"
+              style="background-image: url('kepsek.jpg');">
+            </div>
+            <div class="struktur-body">
+              <h4>Herry, S.pd. M.pd.</h4>
+              <p>Kepala Sekolah</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="struktur-card">
+            <div class="struktur-avatar"
+              style="background-image: url('hera.jpg');">
+            </div>
+            <div class="struktur-body">
+              <h4>Sri Herawati S.si.</h4>
+              <p>Wakil Kepala Sekolah Bidang Kurikulum</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="struktur-card">
+            <div class="struktur-avatar"
+              style="background-image: url('sutan.jpg');">
+            </div>
+            <div class="struktur-body">
+              <h4>Sri Sutan Syahril, S.pd. MM.</h4>
+              <p>Wakil Kepala Sekolah Bidang Kesiswaan</p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="struktur-card">
+            <div class="struktur-avatar"
+              style="background-image: url('hafisah.jpg');">
+            </div>
+            <div class="struktur-body">
+              <h4>Hafisah S.pd. M.pd.</h4>
+              <p>Wakil Kepala Sekola Bidang Hubungan Masyarakat</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fasilitas & Keunggulan -->
+  <section id="fasilitas" class="section">
+    <div class="container section-inner">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Fasilitas & Keunggulan</h2>
+        <p class="section-subtitle">
+          Lingkungan belajar yang modern, nyaman, dan mendukung pengembangan potensi siswa secara optimal.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="feature-icon">
+            <i class="fas fa-chalkboard-teacher"></i>
+          </div>
+          <h3>Ruang Kelas Interaktif</h3>
+          <p>
+            Dilengkapi perangkat multimedia, tata ruang ergonomis, dan pencahayaan yang menunjang konsentrasi belajar.
+          </p>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="feature-icon">
+            <i class="fas fa-flask"></i>
+          </div>
+          <h3>Laboratorium Lengkap</h3>
+          <p>
+            Laboratorium IPA dan komputer dengan peralatan modern untuk praktik dan riset sederhana siswa.
+          </p>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="feature-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3>Prestasi Akademik & Non-Akademik</h3>
+          <p>
+            Rutin meraih juara di tingkat kota, provinsi, hingga nasional dalam berbagai bidang lomba.
+          </p>
+        </div>
+
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="feature-icon">
+            <i class="fas fa-globe-asia"></i>
+          </div>
+          <h3>Berwawasan Global</h3>
+          <p>
+            Pembelajaran literasi digital, bahasa asing, dan kegiatan kolaboratif untuk menghadapi era global.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program Keahlian / Jurusan -->
+  <section id="jurusan" class="section section-alt">
+    <div class="container section-inner">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Program Keahlian / Jurusan</h2>
+        <p class="section-subtitle">
+          Program pembelajaran yang disusun untuk mengasah kemampuan akademik dan karakter siswa.
+        </p>
+      </div>
+
+      <div class="jurusan-grid">
+        <article class="jurusan-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="jurusan-media">
+            <div class="jurusan-video-placeholder">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="jurusan-body">
+            <h3>Ilmu Pengetahuan Alam (IPA)</h3>
+            <p>
+              Fokus pada penguatan kompetensi sains dan teknologi bagi siswa yang ingin melanjutkan studi di bidang kedokteran, teknik, dan sains terapan.
+            </p>
+          </div>
+        </article>
+
+        <article class="jurusan-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="jurusan-media">
+            <div class="jurusan-video-placeholder">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="jurusan-body">
+            <h3>Ilmu Pengetahuan Sosial (IPS)</h3>
+            <p>
+              Mengembangkan kemampuan analisis sosial, ekonomi, dan geografi bagi siswa yang tertarik pada bidang bisnis, hukum, dan ilmu sosial.
+            </p>
+          </div>
+        </article>
+
+        <article class="jurusan-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="jurusan-media">
+            <div class="jurusan-video-placeholder">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="jurusan-body">
+            <h3>Kelas Berbasis Komputer (KBK) </h3>
+            <p>
+              Membina kecakapan berbahasa, sastra, dan budaya untuk siswa yang memiliki minat pada komputer.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Berita & Pengumuman -->
+  <section id="berita" class="section">
+    <div class="container section-inner">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Berita & Pengumuman</h2>
+        <p class="section-subtitle">
+          Informasi terkini seputar kegiatan, pengumuman akademik, dan agenda penting SMA PGRI 2 PALEMBANG.
+        </p>
+      </div>
+
+      <div class="berita-grid">
+        <article class="berita-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="berita-image"
+            style="background-image: url('ppdb.jpg');">
+          </div>
+          <div class="berita-body">
+            <p class="berita-date"><i class="far fa-calendar-alt"></i> 10 Januari 2025</p>
+            <h3>Pengumuman PPDB Tahun Ajaran 2025/2026</h3>
+            <p>
+              Penerimaan Peserta Didik Baru (PPDB) SMA PGRI 2 PALEMBANG telah dibuka. Segera daftarkan diri Anda
+              untuk menjadi bagian dari sekolah unggulan ini.
+            </p>
+            <a href="berita-1.html" class="btn read-more">Read More</a>
+          </div>
+        </article>
+
+        <article class="berita-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="berita-image"
+            style="background-image: url('paskib.jpg');">
+          </div>
+          <div class="berita-body">
+            <p class="berita-date"><i class="far fa-calendar-alt"></i> 28 September 2025 </p>
+            <h3>Juara Umum Piala Bergilir LOBB IPP 2025</h3>
+            <p>
+              Tim Paskib SMA PGRI 2 PALEMBANG berhasil meraih gelar juara umum pada kompetisi LOBB IPP 2025.
+            </p>
+            <a href="berita-2.html" class="btn read-more">Read More</a>
+          </div>
+        </article>
+
+        <article class="berita-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="berita-image"
+            style="background-image: url('putraputri.jpg');">
+          </div>
+          <div class="berita-body">
+            <p class="berita-date"><i class="far fa-calendar-alt"></i> 15 November 2025</p>
+            <h3>Pemilihan Putra-Putri GRIDA 2025</h3>
+            <p>
+              Kegiatan Pemilihan Putra-Putri SMA PGRI 2 Palembang di graha budaya jakabaring.
+            </p>
+            <a href="berita-3.html" class="btn read-more">Read More</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeri" class="section section-alt">
+    <div class="container section-inner">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Galeri Sekolah</h2>
+        <p class="section-subtitle">
+          Dokumentasi momen penting, kegiatan, dan fasilitas yang menjadi kebanggaan SMA PGRI 2 PALEMBANG.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="gallery-filters" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="event">Event</button>
+        <button class="filter-btn" data-filter="IPPG">IPPG</button>
+        <button class="filter-btn" data-filter="WisataEdukasi">Wisata Edukasi</button>
+        <button class="filter-btn" data-filter="guru">Guru</button>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Item 1 -->
+        <div class="gallery-item" data-category="event" data-aos="default" data-aos-delay="50">
+          <div class="gallery-thumb"
+            style="background-image: url('upacara.jpg');"
+            data-full="upacara2.jpg"
+            data-caption="Upacara Bendera SMA PGRI 2 PALEMBANG">
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="gallery-item" data-category="WisataEdukasi" data-aos="default" data-aos-delay="100">
+          <div class="gallery-thumb"
+            style="background-image: url('studytour.jpg');"
+            data-full="studytour2.jpg"
+            data-caption="Wisata Edukasi SMA PGRI 2 Palembang">
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="gallery-item" data-category="event" data-aos="default" data-aos-delay="150">
+          <div class="gallery-thumb"
+            style="background-image: url('praktektari.jpg');"
+            data-full="praktektari2.jpg"
+            data-caption="Ujian Praktek Seni Budaya">
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="gallery-item" data-category="guru" data-aos="zoom-in" data-aos-delay="200">
+          <div class="gallery-thumb"
+            style="background-image: url('guru.jpg');"
+            data-full="pgri.1.jpg"
+            data-caption="Tenaga Pendidik Profesional">
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="gallery-item" data-category="IPPG" data-aos="zoom-in" data-aos-delay="250">
+          <div class="gallery-thumb"
+            style="background-image: url('piala1.jpg');"
+            data-full="piala2.jpg"
+            data-caption="Ikatan Putra-Putri Grida ">
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="gallery-item" data-category="event" data-aos="zoom-in" data-aos-delay="300">
+          <div class="gallery-thumb"
+            style="background-image: url('pentas1.jpg');"
+            data-full="pentas2.jpg"
+            data-caption="Pentas Seni">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Gallery -->
+    <div id="galleryModal" class="modal">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Tutup">
+          <i class="fas fa-times"></i>
+        </button>
+        <img id="modalImage" src="" alt="Galeri SMA PGRI 2 PALEMBANG" />
+        <p id="modalCaption"></p>
+      </div>
+      <div class="modal-backdrop"></div>
+    </div>
+  </section>
+
+  <!-- Prestasi Sekolah -->
+  <section id="prestasi" class="section">
+    <div class="container section-inner">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Prestasi Sekolah</h2>
+        <p class="section-subtitle">
+          Deretan prestasi yang menjadi bukti komitmen SMA PGRI 2 PALEMBANG dalam mencetak generasi juara.
+        </p>
+      </div>
+
+      <div class="prestasi-grid">
+        <div class="prestasi-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="trophy-icon">
+            <i class="fas fa-trophy"></i>
+            <span class="shine"></span>
+          </div>
+          <h3>Juara 1 Teater Gebyar Simpony XI Politeknik Negeri Sriwijaya</h3>
+          <p>
+            Behasil Meraih gelar juara 1 teater di politeknik negeri sriwijaya.
+          </p>
+        </div>
+
+        <div class="prestasi-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="trophy-icon">
+            <i class="fas fa-medal"></i>
+            <span class="shine"></span>
+          </div>
+          <h3>Juara 3 Lomba Senam Hit Heart Seri II</h3>
+          <p>
+            Ekskul Tari di SMA PGI 2 Palembang Berhasil memenangkan lomba Senam SMA/SMK/MA NEGERI/SWASTA SE Sumatra.
+          </p>
+        </div>
+
+        <div class="prestasi-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="trophy-icon">
+            <i class="fas fa-star"></i>
+            <span class="shine"></span>
+          </div>
+          <h3>Juara Madya 3</h3>
+          <p>
+            Ekskul Pasgrida Berhasil meraih kejuaraan daerah olahraga Baris-berbaris Sumatra Selatan tahun 2025.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ekstrakurikuler -->
+  <section id="ekskul" class="section section-alt">
+    <div class="container section-inner">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Ekstrakurikuler</h2>
+        <p class="section-subtitle">
+          Beragam kegiatan yang mendukung pengembangan minat, bakat, dan karakter siswa.
+        </p>
+      </div>
+
+      <!-- Simple Carousel -->
+      <div class="ekskul-carousel" data-aos="fade-up" data-aos-delay="100">
+        <div class="ekskul-track">
+          <!-- Slide 1 -->
+          <div class="ekskul-slide">
+            <div class="ekskul-image"
+              style="background-image: url('tari.jpg');">
+            </div>
+            <div class="ekskul-info glass-card">
+              <h3>Tari</h3>
+              <p>
+                Melatih kemandirian, kepemimpinan, dan kerja sama melalui kegiatan kepramukaan.
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="ekskul-slide">
+            <div class="ekskul-image"
+              style="background-image: url('teater.jpg');">
+            </div>
+            <div class="ekskul-info glass-card">
+              <h3>Teater</h3>
+              <p>
+                Mempersiapkan atlet muda berprestasi dengan latihan rutin dan partisipasi turnamen.
+              </p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="ekskul-slide">
+            <div class="ekskul-image"
+              style="background-image: url('paskib1.jpg');">
+            </div>
+            <div class="ekskul-info glass-card">
+              <h3>Paskibra</h3>
+              <p>
+                Membentuk disiplin, tanggung jawab, dan rasa cinta tanah air melalui kegiatan baris-berbaris.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <button class="ekskul-control prev" aria-label="Sebelumnya">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="ekskul-control next" aria-label="Berikutnya">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <!-- Video Dokumentasi Placeholder -->
+      <div class="ekskul-video" data-aos="fade-up" data-aos-delay="200">
+        <a
+  href="https://www.youtube.com/watch?v=ISI_LINK_VIDEO"
+  target="_blank"
+  class="btn btn-primary video-btn"
+>
+  <i class="fas fa-play"></i>
+  Video Dokumentasi Kegiatan Ekstrakurikuler
+</a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="section">
+    <div class="container section-inner">
+      <div class="section-header" data-aos="fade-up">
+        <h2 class="section-title">Kontak & Lokasi</h2>
+        <p class="section-subtitle">
+          Hubungi kami untuk informasi lebih lanjut atau kunjungi langsung lokasi sekolah.
+        </p>
+      </div>
+
+      <div class="kontak-grid">
+        <!-- Form Kontak -->
+        <div class="kontak-form-wrapper" data-aos="fade-right">
+          <form id="contactForm" class="kontak-form glass-card" novalidate>
+            <h3>Kirim Pesan</h3>
+            <div class="form-group">
+              <label for="nama">Nama Lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required />
+              <small class="form-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@contoh.com" required />
+              <small class="form-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="subjek">Subjek</label>
+              <input type="text" id="subjek" name="subjek" placeholder="Subjek pesan" required />
+              <small class="form-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+              <small class="form-error"></small>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              Kirim Pesan
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <p class="form-success" id="formSuccess"></p>
+          </form>
+        </div>
+
+        <!-- Info & Maps -->
+        <div class="kontak-info-wrapper" data-aos="fade-left">
+          <div class="kontak-info glass-card">
+            <h3>Informasi Kontak</h3>
+            <ul class="kontak-list">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <span>JL. JEND. A YANI PALEMBANG, 9/10 Ulu, Kec. Seberang Ulu i, Kota Palembang, Sumatera Selatan.</span>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <span>(0822)-8255-6194</span>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <span>smapgri2palembang@gmail.com</span>
+              </li>
+              <li>
+                <i class="fas fa-globe"></i>
+                <span>Website Resmi Sekolah</span>
+              </li>
+            </ul>
+
+            <div class="social-links">
+              <a href="#" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="maps-wrapper" data-parallax>
+            <!-- Google Maps Embed Placeholder -->
+            <div class="maps-embed glass-card">
+              <iframe
+			  title="Lokasi SMA PGRI 2 PALEMBANG"
+			  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.618050003876!2d104.7758532!3d-2.9953014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3b77d0f9e6745b:0x7d516e26e712aa5a!2sSMA%20PGRI%202%20Palembang!5e0!3m2!1sid!2sid!4v1700000000000"
+			  width="100%"
+			  height="260"
+			  style="border:0;"
+			  allowfullscreen
+			  loading="lazy"
+			  referrerpolicy="no-referrer-when-downgrade">
+			</iframe>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+       <div class="logo-mark">
+			<img src="logopgri.png" alt="Logo SMA PGRI 2 Palembang">
+		</div>
+
+        <div>
+          <p class="footer-title">SMA PGRI 2 PALEMBANG</p>
+          <p class="footer-text">
+            JL. JEND. A YANI PALEMBANG, 9/10 Ulu, Kec. Seberang Ulu i, Kota Palembang, Sumatera Selatan.<br />
+            Telp:(0822)-8255-6194| Email: smapgri2palembang@gmail.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Menu Cepat</h4>
+        <ul>
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#berita">Berita</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Ikuti Kami</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="currentYear"></span> SMA PGRI 2 PALEMBANG. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- AOS Script -->
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+    integrity="sha512-A7AYkU0J0CwQH2Uu5L6gIZim8YUWvDbDeihj5Z8SGvtQvV4H14R/2uOeGZ5ER5YjZg+QkNo4fU3E7D2yMaS6vw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  ></script>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
